@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Your Post</title>
+    <link href="../src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/index.css">
+</head>
+<body>
+    <!-- DEKSTOP MENU -->
+
+    <nav class="flex justify-between items-center py-7 px-5 xl:px-10 lg:py-5 navbar">
+
+        <h1 class="text-2xl font-bold cursor-pointer underline text-blue-500">My Social Media</h1>
+
+        <div class="hidden lg:flex items-center gap-5 mr-5">
+
+            <button class="border cursor-pointer px-6 py-2 rounded-xl hover:opacity-80">
+                <a href="./index.html">Home Page</a>
+            </button>
+
+            <li class="flex items-center gap-3">
+
+                <label class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" id="themeToggle" onclick="toggleTheme()" class="sr-only peer">
+                
+                <div
+                    class="w-12 h-6 bg-gray-400 rounded-full peer peer-checked:bg-blue-600 transition-all   duration-300">
+                </div>
+
+                <span class="absolute left-0 top-0 peer-checked:translate-x-6 w-6 h-6 bg-white rounded-full shadow-md transform transition-all duration-300">
+                </span>
+
+                </label>
+
+                <span class="text-black font-medium">Dark mode</span>
+
+            </li>
+
+        </div>
+
+        <!-- Mobile Menu Button -->
+        
+        <button onclick="menuBtn()" class="lg:hidden text-3xl">
+            ☰
+        </button>
+
+    </nav>
+
+
+    <!-- MOBILE MENU -->
+
+    <div id="mobileMenu" class="hidden flex flex-col w-full shadow-lg rounded-xl py-4 gap-4 items-center transform opacity-0 scale-95 transition-all duration-300 lg:hidden navbar">
+
+        <button class="border cursor-pointer px-6 py-2 rounded-xl hover:opacity-80">        
+            <a href="./index.html">Home Page</a>
+        </button>
+        
+        <div class="flex justify-center gap-10">
+
+            <li class="flex items-center gap-3">
+
+                <label class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" id="themeToggle" onclick="toggleTheme()" class="sr-only peer">
+                    
+                <div
+                    class="w-12 h-6 bg-gray-400 rounded-full peer peer-checked:bg-blue-600 transition-all duration-300">
+                </div>
+
+                <span class="absolute left-0 top-0 peer-checked:translate-x-6 w-6 h-6 bg-white  rounded-full shadow-md transform transition-all duration-300"></span>
+
+                </label>
+
+                <!-- Label -->
+                <span class="font-medium">Dark mode</span>
+
+            </li>
+
+        </div>
+        
+    </div>
+
+
+
+    <!-- Card -->
+
+    <div class="card min-h-screen flex justify-center items-start pt-15 lg:py-10 bg-gray-100 black">
+
+        <div class="w-11/12 sm:w-2/3 lg:w-1/2 xl:w-2/5 shadow-xl rounded-2xl p-6 card">
+
+            <h1 class="text-center text-2xl font-bold mb-7">Create your Post</h1>
+
+            <label class="font-semibold">Upload Image:</label>
+
+            <div class="w-full my-4">
+
+                <input type="file" id="imgInput" accept="image/*" class="hidden" onchange="showImg(event)">
+
+                <div id="box" onclick="imgInput.click()" 
+                    class="w-full h-48 bg-gray-200 border-2 border-dashed border-gray-400 rounded-xl 
+                    flex justify-center items-center text-gray-600 cursor-pointer text-xl">
+                    + Add Image
+                </div>
+
+                <div id="preview" class="hidden mt-4">
+                    <img id="img" class="w-full h-48 object-cover rounded-xl shadow-md">
+
+                    <button onclick="imgInput.click()"
+                        class="mt-3 w-full bg-blue-600 text-white py-3 rounded-xl font-semibold hover:bg-blue-700">
+                        Change Image
+                    </button>
+                </div>
+
+            </div>
+
+
+            <label class="font-semibold">Post Title:</label>
+            
+            <br>
+
+            <input type="text" placeholder="Enter your post title" id="title"
+               class="mt-2 w-full mb-4 px-4 py-3 border border-gray-300 rounded-xl outline-none focus:ring-2 focus:ring-blue-500">
+
+            <label class="font-semibold">Post Description:</label>
+                <textarea placeholder="What's on your mind?" rows="4" id="desc"
+                class="mt-2 w-full px-4 py-3 border border-gray-300 rounded-xl outline-1 focus:ring-2 focus:ring-blue-500 mt-2.5 mr-3"></textarea>
+
+            <button onclick="savePost()" id="postBtn"
+                class="mt-8 w-full bg-blue-600 text-white py-3 rounded-xl font-semibold hover:bg-blue-700 transition">Add Post
+            </button>
+
+        </div>
+
+    </div>
+    
+    <script src="https://kit.fontawesome.com/ed11e0fc47.js" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="../scripts/addpost.js"></script>
+</body>
+</html>

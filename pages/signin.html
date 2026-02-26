@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link href="../src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body id="body">
+
+    <h1 class="text-4xl font-bold pt-25">SignIn User</h1>
+
+    <div class="text-white shadow-2xs items-center mt-5">
+        
+        <p id="message"></p>
+
+        <div>
+
+            <input type="text" placeholder="Enter your fullname" id="user-name" class="my-2 lg:pr-[30%]">
+            <br>
+            <input type="email" placeholder="Enter your email" id="email" class="my-2">
+            <br>
+            <input type="password" placeholder="Enter your password" id="password" class="my-2">
+        
+        </div>
+
+        <button onclick="signIn()" class="btn">Sign in</button>
+        
+        <br>
+        
+        <button id="googleBtn" class="googleButton mt-5">login with google</button>
+        
+    </div>
+
+    <br>
+
+    <a href="./signup.html" class="set-anc">Dont have an account ! So...SignUp Now</a>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="../scripts/signin.js"></script>
+</body>
+</html>

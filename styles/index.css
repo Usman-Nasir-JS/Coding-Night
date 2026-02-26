@@ -1,0 +1,59 @@
+input{
+    padding-left: 6px;
+    padding-top: 3px;
+    padding-bottom: 7px;
+    border: 3px double black;
+    background-color: white;
+    color: black;
+}
+
+textarea{
+  background-color: white;
+  color: black;
+}
+
+
+/* Dark mode */
+
+.dark-mode {
+  background-color: #121212 !important;
+  color: white;
+}
+
+.dark-mode .navbar {
+  background-color: #1f1f1f !important;
+}
+
+.dark-mode .card {
+  background-color: #1e1e1e !important;
+}
+
+.dark-mode .black {
+    background-color: #121212 !important;
+}
+
+.dark-mode #searchBox {
+  background-color: #121212 !important;
+  color: white;
+  border: 1px solid #555 !important;
+}
+
+.dark-mode input:placeholder {
+  color: #ffffff !important;
+  opacity: 1;
+}
+
+.dark-mode span{
+    color: white;
+}
+
+.dark-mode .color-black{
+  color: black;
+}
+
+/* If you're using textarea too */
+
+.dark-mode textarea:placeholder {
+  color: #ffffff !important;
+  opacity: 1;
+}

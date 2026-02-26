@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media App</title>
+    <link href="../src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+    <!-- DEKSTOP MENU -->
+
+    <nav class="flex justify-between items-center py-6 px-5 xl:px-10 navbar">
+
+        <h1 class="text-2xl font-bold cursor-pointer underline text-blue-500">My Social Media</h1>
+
+        <div class="hidden lg:flex items-center gap-5 mr-5">
+
+            <input id="searchInputDesktop" type="text" placeholder="Search your social post 🔍"
+                class="px-4 py-2 border rounded-xl w-72 outline-none focus:ring-2 focus:ring-blue-500">
+
+            <button class="border cursor-pointer px-6 py-2 rounded-xl hover:opacity-80">
+                <a href="./addpost.html">+ Add Post</a>
+            </button>
+
+            <li class="flex items-center gap-3">
+
+                <label class="relative inline-flex items-center cursor-pointer">
+                
+                    <input type="checkbox" id="themeToggle" onclick="toggleTheme()" class="sr-only peer">
+                
+                    <div class="w-12 h-6 bg-gray-400 rounded-full peer peer-checked:bg-blue-600 transition-all duration-300"></div>
+
+                    <span class="absolute left-0 top-0 peer-checked:translate-x-6 w-6 h-6 bg-white rounded-full shadow-md transform transition-all duration-300"></span>
+
+                </label>
+
+                <!-- Label -->
+                <span class="text-black font-medium">Dark mode</span>
+
+            </li>
+
+            <button onclick="signout()" class="text-2xl cursor-pointer hover:text-red-600">
+                <i class="fa-solid fa-right-from-bracket"></i>
+            </button>
+
+        </div>
+
+        <button onclick="menuBtn()" class="lg:hidden text-3xl">
+            ☰
+        </button>
+
+    </nav>
+
+    <!-- MOBILE MENU -->
+
+    <div id="mobileMenu" class="hidden flex flex-col w-full shadow-lg rounded-xl mt-2 py-4 gap-4 items-center transform opacity-0 scale-95 transition-all duration-300 lg:hidden navbar">
+
+        <input id="searchInputMobile" type="text" placeholder="Search your social post 🔍" class="px-4 py-2 border rounded-xl w-72 outline-none focus:ring-2 focus:ring-blue-500">
+
+        <button class="border cursor-pointer px-6 py-2 rounded-xl hover:opacity-80">    
+            <a href="./addpost.html">+ Add Post</a>
+        </button>
+        
+        <div class="flex justify-center gap-10">
+
+            <li class="flex items-center gap-3">
+
+                <label class="relative inline-flex items-center cursor-pointer">
+                
+                    <input type="checkbox" id="themeToggle" onclick="toggleTheme()" class="sr-only peer">
+                    
+                    <div class="w-12 h-6 bg-gray-400 rounded-full peer peer-checked:bg-blue-600 transition-all duration-300"></div>
+
+                    <span class="absolute left-0 top-0 peer-checked:translate-x-6 w-6 h-6 bg-white  rounded-full shadow-md transform transition-all duration-300"></span>
+
+                </label>
+
+                <!-- Label -->
+                <span class="font-medium">Dark mode</span>
+
+            </li>
+
+            <button onclick="signout()" class="text-2xl text-red-600">
+                <i class="fa-solid fa-right-from-bracket"></i>
+            </button>
+
+        </div>
+        
+    </div>
+
+    <div class="min-h-screen p-6 mt-5">
+
+        <h1 class="text-3xl font-bold mb-10 text-center">All Posts</h1>
+
+        <div id="postContainer" class="grid grid-cols-1 sm:grid-cols-1 lg:grid-cols-1 gap-6 card pt-5"></div>
+
+    </div>
+
+    <script src="https://kit.fontawesome.com/ed11e0fc47.js" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="../scripts/app.js"></script>
+</body>
+</html>
